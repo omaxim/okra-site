@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png?v=2" sizes="32x32">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#FBFAF6">
+<meta name="description" content="Olomouc, every building coloured by its most likely energy class. Modelled estimates, not certificates.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.okra.green/demo.html">
+<meta property="og:title" content="Olomouc map: OKRA">
+<meta property="og:description" content="Olomouc, every building coloured by its most likely energy class. Modelled estimates, not certificates.">
+<meta property="og:image" content="https://www.okra.green/og-okra-v2.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="okra">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.okra.green/og-okra-v2.png">
+<meta name="twitter:image:alt" content="okra">
+<title>Olomouc map: OKRA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="./assets/site.css">
+<script type="module" src="./assets/map.js"></script>
+</head>
+<body class="mappage">
+<header class="topbar">
+  <a href="./" class="logo-link" aria-label="OKRA, front page"><svg class="logo" viewBox="0 0 402 291" role="img" aria-label="okra"><g class="contours"><path/><path/><path/></g><image href="assets/okra-letters.png" width="402" height="291"/></svg></a>
+  <nav class="nav" aria-label="Sections"><a href="./#method">Method</a><a href="./#countries">Countries</a><a href="./#team">Team</a></nav>
+</header>
+<main>
+  <h1 class="map-title">Olomouc, building by building</h1>
+  <p>Every building in the city, coloured by its most likely energy class. These are modelled estimates, not certificates: no certificate has been issued for them.</p>
+  <div class="mapwrap">
+    <canvas id="map" role="img" aria-label="Map of Olomouc's buildings coloured by most likely energy class"></canvas>
+    <div class="zoom"><button type="button" data-zoom="in" aria-label="Zoom in">+</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="fit" aria-label="Back to the centre">○</button></div>
+  </div>
+  <div class="olo-read"><span id="read" aria-live="polite"></span><span class="scale" aria-hidden="true"><i style="background:var(--epc-a)">A</i><i style="background:var(--epc-b)">B</i><i class="dk" style="background:var(--epc-c)">C</i><i class="dk" style="background:var(--epc-d)">D</i><i class="dk" style="background:var(--epc-e)">E</i><i style="background:var(--epc-f)">F</i><i style="background:var(--epc-g)">G</i><span>most likely class</span></span></div>
+  <p class="source" style="margin-top:16px">Footprints: RÚIAN (ČÚZK). Classes on the scale of Decree 264/2020. Grey: outside the model's scope (unheated, production and similar).</p>
+</main>
+<footer class="foot small"><span>Built from public data. © OKRA 2026</span></footer>
+</body>
+</html>
